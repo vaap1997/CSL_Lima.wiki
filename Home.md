@@ -5,4 +5,4 @@ Repository used by University del Pacifico in Lima for the design, development a
 Color recognition using HSB color model. Creates a mesh with nblocks x nblocks (number of blocks), assign a color to each block reading what the camera sees.
 
 2.  **Buildings**
-3D representation of buildings, matching the lego reader with the construction of buildings.
+Create buildings in real time while interacts with the Lego Reader. Predefined configurations of each pattern are drawn in 3D.
