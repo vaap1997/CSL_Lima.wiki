@@ -24,7 +24,9 @@ To start using the Buildings sketch, download the folder and press the play butt
 |     RIGHT    | Rotate the canvas to the right                                  |
 
 **3. Mouse clicked functionality in buildingPlan canvas :** Select an specific building to see its information.
+
 **4. Mouse dragged functionality in buildingPlan canvas :** Translate the canvas while dragging.
+
 **5. Mouse clicked functionality in patterns canvas :** Change the pattern color configuration. Need to safe after changing the patterns colors
 
 **6. Final Results**: 
