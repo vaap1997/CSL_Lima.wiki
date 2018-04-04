@@ -11,5 +11,7 @@ To start using the Graphics, download the folder and press the play button. This
 |     ' '       | Stops the graphic animation in the time specified           |
 
 **3. Final result:** 
+![alt text](https://github.com/vaap1997/Graphics/blob/master/data/Result01.png)
+
 
 
